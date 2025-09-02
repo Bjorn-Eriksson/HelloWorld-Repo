@@ -1,0 +1,40 @@
+#Created by Bjorn Erikson for CIS 121
+
+#Two ways to add comments, the pound sign for single lines, and triple ''' for larger sections.
+'''This is an example of the semicolon comment method.'''
+
+'''
+# Input Section
+first_name = input("What is your first name? ")
+last_name = input("What is your last name? ")
+tech_id = input("What is your Tech ID? ")
+exp_date = input("What is your Tech ID expiration date? ")
+
+
+# Output Section
+print(first_name, last_name, tech_id, exp_date)
+# Output organization via string interpolation (f'blah blah {variable} blah blah)
+print(f'My mav card details are {first_name} {last_name} and the Tech ID is: {tech_id} with an expiration date of {exp_date}')
+'''
+
+#Input section for getting to know lab table
+first_name = input("What is your first name? ")
+last_name = input("What is your last name?")
+fav_artist = input("What's your favorite music artist?")
+#fav_color = input("What's your favorite color? ")
+#fav_food = input("What's your favorite food(s)? ")
+#broken_bones = input("How many bones have you broken? If you have, mind telling me which one? ")
+
+#Output section
+
+print(f"Nice to meet you{first_name} {last_name}! I like {fav_artist} too!")
+
+
+
+
+
+
+
+
+
+
